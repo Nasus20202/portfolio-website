@@ -202,7 +202,7 @@ importers:
         version: 5.3.1
       '@lucide/astro':
         specifier: ^1.17.0
-        version: 1.91.0(astro@7.5.1(@types/node@26.6.12)(@typescript-eslint/types@8.75.0)(jiti@2.7.0)(yaml@2.9.1))
+        version: 1.92.0(astro@7.5.1(@types/node@26.6.12)(@typescript-eslint/types@8.75.0)(jiti@2.7.0)(yaml@2.9.1))
       '@tailwindcss/vite':
         specifier: ^4.3.0
         version: 4.3.5(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
@@ -217,7 +217,7 @@ importers:
         version: 7.5.1(@types/node@26.6.12)(@typescript-eslint/types@8.75.0)(jiti@2.7.0)(yaml@2.9.1)
       lucide-react:
         specifier: ^1.17.0
-        version: 1.91.0(@types/react@19.3.4)(react@19.3.1)
+        version: 1.92.0(@types/react@19.3.4)(react@19.3.1)
       motion:
         specifier: ^15.0.0
         version: 15.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -936,8 +936,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@lucide/astro@1.91.0':
-    resolution: {integrity: sha512-tF+WT5zzxNi6xDiSdyl4c4I3NvQpGH6XL3VhNmZsnXTnbmSYeRVy5qhXDgtGn3bHFwf2IY4tvrx3TmRd7Yg7oA==}
+  '@lucide/astro@1.92.0':
+    resolution: {integrity: sha512-acLNx2dhP+7hIm58G5EYTTi3rVYVfkVUlszGqHLeky+FcoYRJIp0ULsQhe78QdpVzxvQF+T43N0cwl7zs60CJg==}
     peerDependencies:
       astro: ^4 || ^5 || ^6 || ^7
 
@@ -2490,8 +2490,8 @@ packages:
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
-  lucide-react@1.91.0:
-    resolution: {integrity: sha512-v8ouIvdloBZ/EMVvyCNvQ9wipkMRlo0XKEotm8cQdquuZOwfhUdh8WFSdCJpejPrFGC6Pjv2PbFajRVH8oZ7Ug==}
+  lucide-react@1.92.0:
+    resolution: {integrity: sha512-132BJrvYBJKRNpi7NKbtgc/Lop5ZUIHf4QgbAObkyl3BJm14dozoOuTwxqjOitOqmaPL826wo3705qgeJmbiDQ==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -4011,7 +4011,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@lucide/astro@1.91.0(astro@7.5.1(@types/node@26.6.12)(@typescript-eslint/types@8.75.0)(jiti@2.7.0)(yaml@2.9.1))':
+  '@lucide/astro@1.92.0(astro@7.5.1(@types/node@26.6.12)(@typescript-eslint/types@8.75.0)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       astro: 7.5.1(@types/node@26.6.12)(@typescript-eslint/types@8.75.0)(jiti@2.7.0)(yaml@2.9.1)
 
@@ -5664,7 +5664,7 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lucide-react@1.91.0(@types/react@19.3.4)(react@19.3.1):
+  lucide-react@1.92.0(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:

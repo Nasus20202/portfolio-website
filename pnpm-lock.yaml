@@ -195,11 +195,11 @@ importers:
         specifier: ^3.7.3
         version: 3.7.8
       '@fontsource/jetbrains-mono':
-        specifier: ^5.2.8
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.1
       '@fontsource/lato':
-        specifier: ^5.2.7
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.1
       '@lucide/astro':
         specifier: ^1.17.0
         version: 1.96.0(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(jiti@2.7.0)(yaml@2.9.1))
@@ -718,11 +718,11 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@fontsource/jetbrains-mono@5.3.1':
-    resolution: {integrity: sha512-3OfoLKmS/+uhTMWUhJRlrzkw/1L0fFQ76nMa6KEa4XooF2vI1h8kFIf2G7LOt9GMiYnXWHBfFKwDjrpjqy/5bQ==}
+  '@fontsource/jetbrains-mono@6.0.1':
+    resolution: {integrity: sha512-MDLianKJH5ftjBiobI6ZkzSiAbdjudgtSSw2EcNQcktx0mAYdhfcVa1fQIE91Fd0Ii9BU7kYCO1LlPbAZr6PKQ==}
 
-  '@fontsource/lato@5.3.1':
-    resolution: {integrity: sha512-3fCexcl0jgsXaKforqhq4OW8R+Fumi0hJMwQGFfbr6yOBWpKhv8HF5DeLnNMB2LKGbTnh8Mv2jvXIXSsEeZHGg==}
+  '@fontsource/lato@6.0.1':
+    resolution: {integrity: sha512-fGQdJxvqv0mr+p/qPkOH2NymW3qmUyYygzdGlM4MZzvLJlE/bfpthKGgh0dzdZJ6ZOb5wfRbYaZxAE+SvwEImA==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -3964,9 +3964,9 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@fontsource/jetbrains-mono@5.3.1': {}
+  '@fontsource/jetbrains-mono@6.0.1': {}
 
-  '@fontsource/lato@5.3.1': {}
+  '@fontsource/lato@6.0.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:

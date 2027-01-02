@@ -199,7 +199,7 @@ importers:
         version: 6.0.2
       '@fontsource/lato':
         specifier: ^6.0.0
-        version: 6.0.1
+        version: 6.0.2
       '@lucide/astro':
         specifier: ^1.17.0
         version: 1.97.0(astro@7.5.5(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(jiti@2.7.0)(yaml@2.9.1))
@@ -727,8 +727,8 @@ packages:
   '@fontsource/jetbrains-mono@6.0.2':
     resolution: {integrity: sha512-aXZcShfPkEzCVVQ5qytl3U+IpYH70vXWp7Cw9BNW3fjpUG+6euNo+kmub1sE/wBV6iNXe07/1HbqFSXIzJYu2Q==}
 
-  '@fontsource/lato@6.0.1':
-    resolution: {integrity: sha512-fGQdJxvqv0mr+p/qPkOH2NymW3qmUyYygzdGlM4MZzvLJlE/bfpthKGgh0dzdZJ6ZOb5wfRbYaZxAE+SvwEImA==}
+  '@fontsource/lato@6.0.2':
+    resolution: {integrity: sha512-3+imT9z3aL//HXctq9Z4sEyDZir4cETVosMkTs6bNHwqoTvpEElr/PHp84CrS6IibByUYsFEVGW97n+iwG34pg==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -4008,7 +4008,7 @@ snapshots:
 
   '@fontsource/jetbrains-mono@6.0.2': {}
 
-  '@fontsource/lato@6.0.1': {}
+  '@fontsource/lato@6.0.2': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
